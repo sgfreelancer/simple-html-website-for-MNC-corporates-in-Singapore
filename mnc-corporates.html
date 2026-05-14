@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalCorp Singapore</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #0a2540;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad') no-repeat center/cover;
+            height: 80vh;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            background: rgba(0,0,0,0.5);
+            padding: 20px;
+        }
+
+        section {
+            padding: 50px;
+        }
+
+        .services, .offices {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 250px;
+            padding: 20px;
+            background: #f4f4f4;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #0a2540;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>GlobalCorp SG</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#offices">Offices</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Driving Innovation Across Asia-Pacific</h2>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        GlobalCorp Singapore is a leading multinational company providing world-class
+        business solutions across finance, technology, and consulting sectors.
+        Headquartered in Singapore, we serve clients across Asia and globally.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Consulting</h3>
+            <p>Strategic business consulting for global enterprises.</p>
+        </div>
+        <div class="card">
+            <h3>Technology</h3>
+            <p>Innovative IT solutions and digital transformation services.</p>
+        </div>
+        <div class="card">
+            <h3>Finance</h3>
+            <p>Financial advisory and investment solutions.</p>
+        </div>
+    </div>
+</section>
+
+<section id="offices">
+    <h2>Our Offices</h2>
+    <div class="offices">
+        <div class="card">
+            <h3>Singapore HQ</h3>
+            <p>Marina Bay Financial Centre</p>
+        </div>
+        <div class="card">
+            <h3>Tokyo</h3>
+            <p>Business District, Japan</p>
+        </div>
+        <div class="card">
+            <h3>London</h3>
+            <p>Canary Wharf, UK</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@globalcorp.com</p>
+    <p>Phone: +65 1234 5678</p>
+</section>
+
+<footer>
+    <p>© 2026 GlobalCorp Singapore. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
